@@ -1,7 +1,19 @@
 > **Note:** This is a custom fork of [yosh](https://github.com/the-database/yosh) by the-database.  
 > Added features: CDisplayEx-style smooth slideshow with interval, scroll size, and custom keybinds (H/Enter/Space = slideshow, A/D = prev/next, F = fullscreen, Q = quit).
 
+Changed Controls in this Fork
 
+### Custom Controls in this Fork
+- `H` / `Enter` / `Space` — Toggle slideshow on/off
+- `A` / `D` — Previous / Next page
+- `F` — Toggle fullscreen (in addition to `F11`)
+- `Q` — Quit (in addition to `Esc`)
+
+### Slideshow Settings
+Go to ⚙ Settings → **Slideshow & Auto-Scroll** to change:
+- Slideshow interval (ms)
+- Scrolling attempts before changing page
+- Scroll size (px)
 
 
 # yosh
